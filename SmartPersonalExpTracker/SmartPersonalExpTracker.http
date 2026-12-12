@@ -1,0 +1,6 @@
+@SmartPersonalExpTracker_HostAddress = http://localhost:5032
+
+GET {{SmartPersonalExpTracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

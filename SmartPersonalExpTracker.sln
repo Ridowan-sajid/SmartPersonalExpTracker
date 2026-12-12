@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPersonalExpTracker", "SmartPersonalExpTracker\SmartPersonalExpTracker.csproj", "{E0607D75-22E5-42F2-A7AC-925563C9B12B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPersonalExpTracker.Infrastructure", "SmartPersonalExpTracker.Infrastructure\SmartPersonalExpTracker.Infrastructure.csproj", "{99B831CF-03EE-4BFD-B7E6-6391A5D74484}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPersonalExpTracker.Core", "SmartPersonalExpTracker.Core\SmartPersonalExpTracker.Core.csproj", "{1D89B05F-5445-4E8B-A1E4-6E4981B79891}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E0607D75-22E5-42F2-A7AC-925563C9B12B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0607D75-22E5-42F2-A7AC-925563C9B12B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0607D75-22E5-42F2-A7AC-925563C9B12B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0607D75-22E5-42F2-A7AC-925563C9B12B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99B831CF-03EE-4BFD-B7E6-6391A5D74484}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99B831CF-03EE-4BFD-B7E6-6391A5D74484}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99B831CF-03EE-4BFD-B7E6-6391A5D74484}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99B831CF-03EE-4BFD-B7E6-6391A5D74484}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D89B05F-5445-4E8B-A1E4-6E4981B79891}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D89B05F-5445-4E8B-A1E4-6E4981B79891}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D89B05F-5445-4E8B-A1E4-6E4981B79891}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D89B05F-5445-4E8B-A1E4-6E4981B79891}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A9C7375C-C338-43E6-B0AF-5F28259661AB}
+	EndGlobalSection
+EndGlobal
